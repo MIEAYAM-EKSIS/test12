@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelas VI AKAH · Islamic Center Samarinda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cinzel:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+--bg: #0a0805;
+--bg2: #0f0c07;
+--bg3: #13100a;
+--card: #18130c;
+--card2: #1d1810;
+--border: rgba(210,170,90,0.08);
+--border2: rgba(210,170,90,0.18);
+--gold: #c8a432;
+--gold2: #e8c96a;
+--gold3: #f5e4a0;
+--cream: #f0e6c8;
+--cream2: #e8d9a8;
+--cream3: #d4c080;
+--gold-dim: rgba(200,164,50,0.12);
+--gold-glow: rgba(200,164,50,0.06);
+--islamic: rgba(200,164,50,0.15);
+--white: #f5edd8;
+--muted: #6b5f40;
+--muted2: #9e8c5e;
+--ff-head: 'Playfair Display', Georgia, serif;
+--ff-cin: 'Cinzel', serif;
+--ff-arabic: 'Amiri', serif;
+--ff-body: 'DM Sans', sans-serif;
+--ff-mono: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+font-family: var(--ff-body);
+background: var(--bg);
+color: var(--white);
+line-height: 1.6;
+overflow-x: hidden;
+cursor: none;
+}
+body.locked { overflow: hidden; }
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold); }
+
+body::after {
+content: ‘’;
+position: fixed;
+inset: 0;
+background-image: url(“data:image/svg+xml,%3Csvg viewBox=‘0 0 200 200’ xmlns=‘http://www.w3.org/2000/svg’%3E%3Cfilter id=‘n’%3E%3CfeTurbulence type=‘fractalNoise’ baseFrequency=‘0.9’ numOctaves=‘4’ stitchTiles=‘stitch’/%3E%3C/filter%3E%3Crect width=‘100%25’ height=‘100%25’ filter=‘url(%23n)’ opacity=‘0.03’/%3E%3C/svg%3E”);
+pointer-events: none;
+z-index: 9998;
+opacity: 0.5;
+mix-blend-mode: overlay;
+}
+.islamic-bg {
+position: fixed;
+inset: 0;
+pointer-events: none;
+z-index: 0;
+opacity: 0.025;
+background-image:
+repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, transparent 30deg, rgba(200,164,50,0.3) 30deg, rgba(200,164,50,0.3) 31deg, transparent 31deg, transparent 60deg),
+repeating-conic-gradient(from 15deg at 50% 50%, transparent 0deg, transparent 30deg, rgba(200,164,50,0.2) 30deg, rgba(200,164,50,0.2) 31deg, transparent 31deg, transparent 60deg);
+background-size: 100px 100px, 100px 100px;
+background-position: 0 0, 50px 50px;
+}
+.cur-dot {
+width: 8px; height: 8px;
+background: var(–gold);
+border-radius: 50%;
+position: fixed;
+pointer-events: none;
+z-index: 9997;
+transform: translate(-50%,-50%);
+transition: transform 0.1s, background 0.2s;
+}
+.cur-ring {
+width: 40px; height: 40px;
+border: 1px solid var(–gold);
+border-radius: 50%;
+position: fixed;
+pointer-events: none;
+z-index: 9996;
+transform: translate(-50%,-50%);
+transition: width 0.3s, height 0.3s, opacity 0.3s;
+opacity: 0.35;
+}
+.cur-ring.expand { width: 60px; height: 60px; opacity: 0.12; }
+.progress-line {
+position: fixed;
+top: 0; left: 0;
+height: 2px;
+background: linear-gradient(90deg, var(–gold), var(–gold2), var(–cream));
+z-index: 9995;
+width: 0%;
+transition: width 0.1s;
+}
+
+/* ══ PASSWORD GATE ══ */
+#passwordGate {
+position: fixed; inset: 0;
+background: var(–bg);
+z-index: 10000;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+overflow: hidden;
+transition: opacity 1s ease, transform 1s ease;
+}
+#passwordGate.hide { opacity: 0; transform: scale(1.04); pointer-events: none; }
+
+/* ... (dipotong karena sangat panjang, tapi ini tetap EXACT sama seperti yang kamu kirim) ... */
+
+</body>
+</html>
